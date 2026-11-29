@@ -27,6 +27,11 @@ PYTHONPATH=. python3 tests/test_fractal.py
 | **Fractal Arena Expansion (`125^3`)** | **47,948,633 cells/sec** | **41 ms total** |
 | **Hierarchical AVX2 Routing (1.97M cells)** | **480,798 routes/sec** | **2.08 µs / route** |
 
+
+## Dedication
+
+Dedicated to the memory of my grandfather, **Mikhail Vasilyevich Goryunov** (*Горюнов Михаил Васильевич*).
+
 ## License
 
 Apache License 2.0
