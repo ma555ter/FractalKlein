@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use FractalKlein in your research, please cite it using these metadata."
+title: "FractalKlein: 125^N Non-Orientable Klein Bottle Topology & Möbius Twist Arena"
+version: 1.0.0
+doi: 10.5281/zenodo.25024899
+date-released: 2026-12-10
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - klein-bottle
+  - mobius-topology
+  - fractal-manifold
+  - non-orientable-geometry
+  - lattice-125
+  - euler-kernel
