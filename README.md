@@ -4,7 +4,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25024899.svg)](https://doi.org/10.5281/zenodo.25024899)
 
 > *«Вселенная не играет в кости. Не её масштаб.»*  
-> *Посвящается памяти моего деда, — механика с абсолютным слухом, который был моим педантичным романтиком, архивом смысла.*
+> *To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
 [![x86-64 NASM Build & Test](https://github.com/ma555ter/FractalKlein/actions/workflows/ci.yml/badge.svg)](https://github.com/ma555ter/FractalKlein/actions/workflows/ci.yml)
 ![Architecture](https://img.shields.io/badge/Architecture-x86--64%20(AVX2)-blue)
@@ -36,7 +36,7 @@ PYTHONPATH=. python3 tests/test_fractal.py
 
 ## Dedication
 
-Dedicated to the memory of my grandfather, **Mikhail Vasilyevich Goryunov** (*Горюнов Михаил Васильевич*).
+To the memory of my grandpa — **Mikhail Vasilyevich Goryunov**, a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.
 
 ## License
 
